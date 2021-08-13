@@ -14,6 +14,8 @@ Cần lưu ý, `avatar_url` là tên file nằm trong thư mục [`/public/avata
 
 Nếu field `avatar_url` rỗng, thì avatar mặc định sẽ được sử dụng.
 
+Bạn có thể tham khảo PR mẫu sau đây và làm theo: https://github.com/webuild-community/federated-blog/pull/44/files
+
 ![](https://read.webuild.community/_next/image?url=%2Favatars%2Fkaonashi.jpg&w=96&q=75)
 
 Nếu có bất kỳ câu hỏi nào, bạn có thể tạo Issue mới nhé.
